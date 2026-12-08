@@ -64,6 +64,7 @@
 | [0135-candy](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0217-contains-duplicate) |
@@ -95,12 +96,14 @@
 | [0049-group-anagrams](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0079-word-search) |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0179-largest-number) |
 | [0500-keyboard-row](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0500-keyboard-row) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 ## Two Pointers
 |  |
 | ------- |
@@ -202,6 +205,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -221,6 +225,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0219-contains-duplicate-ii) |
@@ -365,4 +370,12 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0084-largest-rectangle-in-histogram) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
