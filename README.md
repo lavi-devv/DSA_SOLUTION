@@ -87,6 +87,7 @@
 | [0566-reshape-the-matrix](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0594-longest-harmonious-subsequence) |
+| [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
@@ -141,6 +142,7 @@
 | [0048-rotate-image](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0268-missing-number) |
+| [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
 ## Sorting
 |  |
 | ------- |
