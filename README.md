@@ -90,6 +90,7 @@
 | [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0605-can-place-flowers) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
@@ -146,6 +147,7 @@
 | [0066-plus-one](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0268-missing-number) |
 | [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
 ## Sorting
 |  |
 | ------- |
@@ -168,6 +170,7 @@
 | [0506-relative-ranks](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0594-longest-harmonious-subsequence) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
