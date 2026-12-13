@@ -91,6 +91,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
@@ -260,6 +261,7 @@
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0594-longest-harmonious-subsequence) |
+| [0643-maximum-average-subarray-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 ## Design
 |  |
 | ------- |
