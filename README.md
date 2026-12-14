@@ -92,6 +92,7 @@
 | [0605-can-place-flowers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
@@ -172,6 +173,7 @@
 | [0561-array-partition](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -223,6 +225,7 @@
 | [0136-single-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
@@ -247,6 +250,7 @@
 | [0575-distribute-candies](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
