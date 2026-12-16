@@ -66,6 +66,7 @@
 | [0137-single-number-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0140-word-break-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0217-contains-duplicate) |
@@ -150,6 +151,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0268-missing-number) |
 | [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
@@ -341,6 +343,7 @@
 | [0042-trapping-rain-water](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0085-maximal-rectangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
