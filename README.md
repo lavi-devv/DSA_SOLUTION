@@ -95,6 +95,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
+| [0661-image-smoother](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0661-image-smoother) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
@@ -329,6 +330,7 @@
 | [0130-surrounded-regions](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0566-reshape-the-matrix) |
+| [0661-image-smoother](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0661-image-smoother) |
 ## Simulation
 |  |
 | ------- |
