@@ -66,6 +66,7 @@
 | [0137-single-number-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0179-largest-number) |
@@ -152,6 +153,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0066-plus-one) |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0268-missing-number) |
 | [0598-range-addition-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0598-range-addition-ii) |
@@ -246,6 +248,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0219-contains-duplicate-ii) |
@@ -406,4 +409,16 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
