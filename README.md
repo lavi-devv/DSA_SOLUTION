@@ -97,6 +97,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0645-set-mismatch) |
 | [0661-image-smoother](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0661-image-smoother) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/1480-running-sum-of-1d-array) |
 ## String
