@@ -68,6 +68,7 @@
 | [0140-word-break-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0217-contains-duplicate) |
@@ -228,6 +229,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0140-word-break-ii) |
+| [0152-maximum-product-subarray](https://github.com/lavi-devv/DSA_SOLUTION/tree/master/0152-maximum-product-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |
